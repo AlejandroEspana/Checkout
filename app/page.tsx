@@ -1,4 +1,3 @@
-
 export default function CheckoutPage() {
   const items = [
     {
@@ -33,7 +32,7 @@ export default function CheckoutPage() {
       <header className="bg-[#001a4d] text-white">
         {/* Top Bar */}
         <div className="border-b border-[#002e7f]">
-          <div className="max-w-screen-xl mx-auto px-6 sm:px-8 py-4 flex items-center justify-between">
+          <div className="max-w-7xl mx-auto px-6 sm:px-8 py-4 flex items-center justify-between">
             <button className="flex items-center gap-2 text-sm font-medium hover:text-gray-300 transition-colors">
               <svg
                 xmlns="http://www.w3.org/2000/svg"
@@ -73,7 +72,7 @@ export default function CheckoutPage() {
 
         {/* Progress Bar */}
         <div className="bg-[#1e3a8a]">
-          <div className="max-w-screen-xl mx-auto px-6 sm:px-8 py-4">
+          <div className="max-w-7xl mx-auto px-6 sm:px-8 py-4">
             <div className="flex items-center justify-between gap-8">
               {/* Steps Container */}
               <div className="flex items-center gap-8">
@@ -120,8 +119,8 @@ export default function CheckoutPage() {
       </header>
 
       {/* MAIN CONTENT */}
-      <main className="flex-grow">
-        <div className="max-w-screen-xl mx-auto px-6 sm:px-8 py-8">
+      <main className="grow">
+        <div className="max-w-7xl mx-auto px-6 sm:px-8 py-8">
           <div className="grid grid-cols-1 lg:grid-cols-3 gap-6">
             {/* LEFT PANEL - Order Items */}
             <div className="lg:col-span-2">
@@ -156,17 +155,17 @@ export default function CheckoutPage() {
                       className={`flex gap-4 ${idx < items.length - 1 ? "pb-6 border-b border-gray-200" : ""}`}
                     >
                       {/* Product Image */}
-                      <div className="h-16 w-16 bg-gray-200 rounded flex-shrink-0 overflow-hidden" />
+                      <div className="h-16 w-16 bg-gray-200 rounded shrink-0 overflow-hidden" />
 
                       {/* Product Info */}
-                      <div className="flex-grow">
+                      <div className="grow">
                         <p className="text-sm font-semibold text-gray-900">{item.name}</p>
                         <p className="text-xs text-gray-600 mt-1">{item.color}</p>
                         <p className="text-xs text-gray-600">Quantity: {item.quantity} items</p>
                       </div>
 
                       {/* Price */}
-                      <div className="text-right flex-shrink-0">
+                      <div className="text-right shrink-0">
                         <p className="text-sm font-semibold text-gray-900">€{item.price.toFixed(2)}</p>
                         <p className="text-xs text-gray-600 mt-1">€{item.pricePerUnit.toFixed(2)} per item</p>
                       </div>
